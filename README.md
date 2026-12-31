@@ -2,7 +2,22 @@
 
 Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de blocos por versões que se mexem de verdade. As contas são feitas na placa de vídeo.
 
-Aqui não tem o código, só a explicação de **como funciona**.
+## 🎮 Baixar e testar
+
+1. Tenha o Minecraft **Java 1.21.1**.
+2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
+3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
+4. Baixe o `aqua-vital-1.77.0.jar` na parte **Releases** desta página.
+5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
+
+A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
+
+**Antes de testar:**
+- É uma versão de teste (beta) e pode ter erros. Use um **mundo novo**: a água do mod pode derrubar construções.
+- Feito para jogar sozinho.
+- Precisa de uma placa de vídeo boa. A gente faz o mod numa RTX 3050 de 6 GB. Em outras placas ainda não foi testado.
+
+Aqui não tem o código, só o mod pronto e a explicação de **como funciona**.
 
 ![A onda sobe na areia e volta](fotos/onda.jpg)
 
@@ -44,8 +59,8 @@ Cada parte tem um laboratório fora do jogo. Ele roda as mesmas contas, tira fot
 
 ## 📌 De onde veio a base
 
-A grade fina e parte da água de mapa foram adaptadas do mod **FlowCraft**, do Vrakk.
+A grade fina e parte da água de mapa foram adaptadas do mod **FlowCraft**, do Vrakk, com a permissão dele.
 
 ## 🔒 Pode usar?
 
-Só com permissão do dono. Vale pra pessoas e pra inteligência artificial. A regra completa está em [LICENSE.md](LICENSE.md).
+Pode baixar e jogar. Pode gravar vídeo jogando. Copiar, mudar, repostar o arquivo ou usar o código em outro projeto, só com permissão do dono. Vale pra pessoas e pra inteligência artificial. A regra completa está em [LICENSE.md](LICENSE.md).
