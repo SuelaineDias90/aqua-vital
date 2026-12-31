@@ -7,7 +7,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o `aqua-vital-1.77.0.jar` na parte **Releases** desta página.
+4. Baixe o `aqua-vital-1.77.1.jar` na parte **Releases** desta página.
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
