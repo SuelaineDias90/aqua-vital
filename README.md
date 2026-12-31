@@ -1,0 +1,51 @@
+# 🌊 Aqua Vital
+
+Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de blocos por versões que se mexem de verdade. As contas são feitas na placa de vídeo.
+
+Aqui não tem o código, só a explicação de **como funciona**.
+
+![A onda sobe na areia e volta](fotos/onda.jpg)
+
+## 💧 Água
+
+**1. Mapa de altura.** O chão em volta do jogador vira uma grade. Cada quadradinho guarda duas coisas: a altura do chão e quanta água tem em cima. A água sempre escorre do lado mais alto pro mais baixo, e leva embalo.
+
+**2. Duas grades.** Longe do jogador, 1 quadradinho por bloco. Perto, cada bloco vira 16 x 16 quadradinhos, pra mostrar os detalhes sem pesar demais.
+
+**3. Queda.** Quando a água passa de uma beirada, vira um lençol que cai, estica e rasga. Lá embaixo volta a ser água de mapa.
+
+**4. Força.** Água funda e rápida empurra o jogador, arromba porta e leva casa de madeira.
+
+**5. Dormir.** Água parada não gasta conta. Só acorda quando alguma coisa mexe.
+
+## 🏖️ Praia
+
+A onda cresce no raso, enrola, quebra e sobe na areia. Depois perde força e escorre de volta pro mar.
+
+A areia do Minecraft é reta, então a água não teria por que voltar. O truque é uma **ladeira de mentira**: perto do mar, a água rasa sente uma descida que não existe no chão.
+
+## 🏜️ Areia e neve
+
+![Areia caindo de um penhasco](fotos/areia.jpg)
+
+É o mesmo mapa de altura, com uma regra a mais: a areia aguenta uma ladeira até certo ponto. Passou disso, ela solta e corre. Correndo, o atrito é menor, por isso ela passa do ponto antes de parar. Isso é uma avalanche!
+
+## 🌋 Lava
+
+Parecida com a água, mas grossa e lenta.
+
+## 🎨 Cor
+
+A luz perde o vermelho primeiro quando entra na água. Por isso água rasa fica transparente e água funda fica azul. De noite tudo escurece junto com o céu.
+
+## 🔧 Como a gente acha os erros
+
+Cada parte tem um laboratório fora do jogo. Ele roda as mesmas contas, tira fotos e mede se a água ou a areia somem do nada.
+
+## 📌 De onde veio a base
+
+A grade fina e parte da água de mapa foram adaptadas do mod **FlowCraft**, do Vrakk.
+
+## 🔒 Pode usar?
+
+Só com permissão do dono. Vale pra pessoas e pra inteligência artificial. A regra completa está em [LICENSE.md](LICENSE.md).
