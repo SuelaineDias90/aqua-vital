@@ -1,19 +1,31 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.85.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.85.0/aqua-vital-1.85.0.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.86.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.86.0/aqua-vital-1.86.0.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.85.0
+## ⚠️ IMPORTANTE: novidades da 1.86.0
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
 
+- 🌍 **Mapa do Mundo:** um tipo de mundo novo, com os continentes no formato de verdade: América, Europa, África, Ásia, Austrália e Antártida. Cada lugar tem seu clima: selva, deserto, montanha, neve. Seus mundos antigos não mudam.
+- 🏙️ **29 cidades:** Rio, São Paulo, Salvador, Lisboa, Paris, Londres, Roma, Nova York, Cairo, Tóquio e mais. Cada uma tem casas do jeito do lugar, bandeira, gente na rua e um monumento na praça.
+- ✈️ **Viajar:** a tecla **I** abre o mapa. Clique numa cidade pra ir até lá. Também dá pelo chat: `/viajar paris`. Precisa dos comandos ligados no mundo.
+
+**Como entrar:** no menu do jogo, clique no botão **Mapa do Mundo**. Você nasce no Rio.
+
+O mapa inteiro e 9 cidades foram gerados e testados fora do jogo. As outras 20 só foram vistas em foto. O botão, a tecla I e a viagem ainda não foram testados dentro do jogo. É beta! Achou um erro? Conta pra gente!
+
+![Seis das 29 cidades, no nosso laboratório fora do jogo](fotos/cidades.jpg)
+
+![O mundo que o mod gera, visto de cima. Os pontos vermelhos são as cidades](fotos/mapa-do-mundo.jpg)
+
+**O que já veio na 1.85:**
+
 - 🦜 **Papagaio realista:** feito pena por pena, nas 5 cores do jogo. Abre a asa pra voar, fecha quando pousa e dança com música. No ombro do jogador ele ainda é o do Minecraft.
 - 🌋 **Lava com cor nova:** vermelho escuro, laranja vivo e a beirada acesa.
 - 🪣 **A lava faz mais coisas da água:** fonte pra cima, jogar do balde no ar, e subir em pano quando algo cai nela ou explode.
 - 💧 **Água caindo igual de perto e de longe:** a queda agora é sempre o lençol, e aparece até uns 88 blocos.
-
-O papagaio, a cor e a fonte de lava foram testados fora do jogo. Jogar o balde de lava e a lava subindo na explosão ainda não foram testados. É beta! Achou um erro? Conta pra gente!
 
 ![O papagaio, no nosso laboratório fora do jogo](fotos/papagaio.jpg)
 
@@ -49,7 +61,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.85.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.85.0/aqua-vital-1.85.0.jar).
+4. Baixe o [aqua-vital-1.86.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.86.0/aqua-vital-1.86.0.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
