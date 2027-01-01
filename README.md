@@ -1,12 +1,23 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.86.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.86.0/aqua-vital-1.86.0.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.88.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.88.0/aqua-vital-1.88.0.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.86.0
+## ⚠️ IMPORTANTE: novidades da 1.88.0
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
+
+- 🧊 **Cubo infinito realista:** o bloco que jorra sem parar virou um cubo de líquido de verdade: quina redonda, treme, e a luz quebra lá dentro. Tem de água, piscina, lava, slime, mel, leite, açaí, refri, ácido, cimento e dos líquidos que você cria no F7.
+- 💪 **Impossível de quebrar:** nem soco no criativo, nem TNT, nem pistão. Pra parar, clique nele com um bloco na mão: o bloco entra no lugar.
+- 💧 **Água mais bonita:** o jato ficou azul e transparente, com gotinhas finas e respingo.
+- 🔥 **Água apaga fogo:** fogo, fogo azul e casa pegando fogo apagam com vapor, e a brasa vira carvão.
+
+O cubo e o fogo passaram nos testes fora do jogo, e a água foi conferida em fotos. Dentro do jogo ainda não foram testados. É beta! Achou um erro? Conta pra gente!
+
+![Os cubos infinitos, no nosso laboratório fora do jogo](fotos/cubos.jpg)
+
+**O que já veio na 1.86:**
 
 - 🌍 **Mapa do Mundo:** um tipo de mundo novo, com os continentes no formato de verdade: América, Europa, África, Ásia, Austrália e Antártida. Cada lugar tem seu clima: selva, deserto, montanha, neve. Seus mundos antigos não mudam.
 - 🏙️ **29 cidades:** Rio, São Paulo, Salvador, Lisboa, Paris, Londres, Roma, Nova York, Cairo, Tóquio e mais. Cada uma tem casas do jeito do lugar, bandeira, gente na rua e um monumento na praça.
@@ -14,7 +25,7 @@ Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponh
 
 **Como entrar:** no menu do jogo, clique no botão **Mapa do Mundo**. Você nasce no Rio.
 
-O mapa inteiro e 9 cidades foram gerados e testados fora do jogo. As outras 20 só foram vistas em foto. O botão, a tecla I e a viagem ainda não foram testados dentro do jogo. É beta! Achou um erro? Conta pra gente!
+O mapa inteiro e 9 cidades foram gerados e testados fora do jogo. As outras 20 só foram vistas em foto. O botão, a tecla I e a viagem ainda não foram testados dentro do jogo.
 
 ![Seis das 29 cidades, no nosso laboratório fora do jogo](fotos/cidades.jpg)
 
@@ -61,7 +72,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.86.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.86.0/aqua-vital-1.86.0.jar).
+4. Baixe o [aqua-vital-1.88.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.88.0/aqua-vital-1.88.0.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
