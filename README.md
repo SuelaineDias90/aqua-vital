@@ -1,20 +1,31 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.84.2](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.84.2/aqua-vital-1.84.2.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.85.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.85.0/aqua-vital-1.85.0.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.84.2
+## ⚠️ IMPORTANTE: novidades da 1.85.0
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
+
+- 🦜 **Papagaio realista:** feito pena por pena, nas 5 cores do jogo. Abre a asa pra voar, fecha quando pousa e dança com música. No ombro do jogador ele ainda é o do Minecraft.
+- 🌋 **Lava com cor nova:** vermelho escuro, laranja vivo e a beirada acesa.
+- 🪣 **A lava faz mais coisas da água:** fonte pra cima, jogar do balde no ar, e subir em pano quando algo cai nela ou explode.
+- 💧 **Água caindo igual de perto e de longe:** a queda agora é sempre o lençol, e aparece até uns 88 blocos.
+
+O papagaio, a cor e a fonte de lava foram testados fora do jogo. Jogar o balde de lava e a lava subindo na explosão ainda não foram testados. É beta! Achou um erro? Conta pra gente!
+
+![O papagaio, no nosso laboratório fora do jogo](fotos/papagaio.jpg)
+
+![A fonte de lava, no nosso laboratório fora do jogo](fotos/lava.jpg)
+
+**O que já veio na 1.84:**
 
 - 🏄 **Consertado:** a onda do canal agora acha o mar e aparece na praia onde você estiver (`/bichosmar canal`). Coqueiro e guarda-sol no caminho saem e voltam pro lugar depois.
 - 🌊 **Tsunami que enrola:** a onda levanta, fica turquesa com a luz passando por dentro, e a crista passa da frente e cai. Não é animação pronta: a crista cai com física.
 - 📏 **De qualquer tamanho:** funciona de ondinha até 200 blocos. Antes, as de 100 e 200 falhavam.
 - 🏠 **Chega na praia enrolando:** passa por cima das casas, e a água abre em volta do que ela bate.
 - 💨 **Mais realista:** espuma em renda, névoa saindo da crista e gotas finas.
-
-As novidades foram testadas fora do jogo, mas ainda é beta. Achou um erro? Conta pra gente!
 
 ![O tsunami que enrola, no nosso laboratório fora do jogo](fotos/tsunami.jpg)
 
@@ -38,7 +49,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.84.2.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.84.2/aqua-vital-1.84.2.jar).
+4. Baixe o [aqua-vital-1.85.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.85.0/aqua-vital-1.85.0.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
