@@ -1,12 +1,23 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.83.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.83.0/aqua-vital-1.83.0.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.84.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.84.0/aqua-vital-1.84.0.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.83.0
+## ⚠️ IMPORTANTE: novidades da 1.84.0
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
+
+- 🌊 **Tsunami que enrola:** a onda levanta, fica turquesa com a luz passando por dentro, e a crista passa da frente e cai. Não é animação pronta: a crista cai com física.
+- 📏 **De qualquer tamanho:** funciona de ondinha até 200 blocos. Antes, as de 100 e 200 falhavam.
+- 🏠 **Chega na praia enrolando:** passa por cima das casas, e a água abre em volta do que ela bate.
+- 💨 **Mais realista:** espuma em renda, névoa saindo da crista e gotas finas.
+
+As novidades foram testadas fora do jogo, mas ainda é beta. Achou um erro? Conta pra gente!
+
+![O tsunami que enrola, no nosso laboratório fora do jogo](fotos/tsunami.jpg)
+
+**O que já veio na 1.83.0:**
 
 - 🏄 **Onda gigante na praia:** uma turma cava um canal na areia, a água corre com força pro mar e faz uma onda enorme parada. Eles surfam nela e, no fim, tampam o buraco. Fica na ponta da praia da cidade, de dia. Pra chamar na hora: `/bichosmar canal`.
 - 🤿 **Embaixo d'água:** o raso é verde com raios de sol, e o fundo fica azul escuro.
@@ -17,8 +28,6 @@ Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponh
 - ⚡ **Mais leve:** muita água gasta menos do que antes.
 - 🏜️ **Areia consertada:** não deve mais travar nem teletransportar o jogador.
 
-As novidades foram testadas fora do jogo, mas ainda é beta. Achou um erro? Conta pra gente!
-
 ![A onda do canal, no nosso laboratório fora do jogo](fotos/onda-canal.jpg)
 
 Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de blocos por versões que se mexem de verdade. As contas são feitas na placa de vídeo.
@@ -28,7 +37,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.83.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.83.0/aqua-vital-1.83.0.jar).
+4. Baixe o [aqua-vital-1.84.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.84.0/aqua-vital-1.84.0.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
