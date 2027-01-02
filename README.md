@@ -1,13 +1,28 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.90.1](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.1/aqua-vital-1.90.1.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.90.2](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.2/aqua-vital-1.90.2.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.90.1
+## 📸 Fotos de dentro do jogo
+
+Tudo isto é Minecraft de verdade com o Aqua Vital, no **modo vídeo**, a qualidade mais alta do mod. **Sem nenhum shader ligado!**
+
+![A cachoeira do parque aquático, dentro do jogo](fotos/jogo-cachoeira.jpg)
+
+![O parque aquático com os três toboáguas, dentro do jogo](fotos/jogo-parque.jpg)
+
+![O rio lento com boia e gente passeando, dentro do jogo](fotos/jogo-rio.jpg)
+
+![A piscina com ondas batendo na borda, dentro do jogo](fotos/jogo-piscina.jpg)
+
+![Uma represa cheia atrás do muro, com a vila na frente, dentro do jogo](fotos/jogo-represa.jpg)
+
+## ⚠️ IMPORTANTE: novidades da 1.90.2
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
 
+- 🪣 **O balde vazio funciona:** clique com o botão direito e ele pega água, lava, slime, mel, açaí, leite, piscina, refri, ácido, cimento e os líquidos que você cria no F7. O líquido abaixa onde você pegou. Mar, lago e cubo infinito não acabam.
 - 🌪️ **Desastres naturais:** digite `/desastres` e escolha no menu: tornado, tromba d'água, furacão, vendaval, granizo, enchente, tempestade de areia, ressaca e deslizamento. Cada um tem força de 1 a 3, e o botão **PARAR TUDO** acaba com ele. As casas ficam inteiras, a não ser que você ligue o contrário no menu. Árvores podem cair.
 - 🎢 **Parque aquático:** o comando `/parqueaquatico` constrói um parque com toboáguas, boias, piscina de ondas, rio lento e um baldão que vira. Pra desfazer: `/aquavital_desfaz`.
 - 🌋 **Lava no labirinto:** a lava agora desce de um corredor pro outro, igual à água. Dá pra fazer corrida de água contra lava!
@@ -16,11 +31,9 @@ Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponh
 
 Os comandos precisam estar ligados no mundo. Teste os desastres num **mundo novo**.
 
-Isso tudo foi testado fora do jogo, mas ainda não dentro dele. A ressaca e a tromba d'água tiveram menos teste, e a tempestade de areia é a mais pesada. É beta! Achou um erro? Conta pra gente!
+O parque aquático já foi usado dentro do jogo. O resto, com o balde, foi testado só fora dele. A ressaca e a tromba d'água tiveram menos teste, e a tempestade de areia é a mais pesada. É beta! Achou um erro? Conta pra gente!
 
 ![Tornado, tromba d'água, tempestade de areia e granizo, no nosso laboratório fora do jogo](fotos/desastres.jpg)
-
-![O parque aquático, no nosso laboratório fora do jogo](fotos/parque.jpg)
 
 ![A lava descendo os corredores, no nosso laboratório fora do jogo](fotos/lava-corredor.jpg)
 
@@ -88,7 +101,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.90.1.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.1/aqua-vital-1.90.1.jar).
+4. Baixe o [aqua-vital-1.90.2.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.2/aqua-vital-1.90.2.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
