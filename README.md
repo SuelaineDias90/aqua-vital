@@ -1,19 +1,35 @@
 # 🌊 Aqua Vital
 
-## [⬇️ BAIXAR O AQUA VITAL 1.88.0](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.88.0/aqua-vital-1.88.0.jar)
+## [⬇️ BAIXAR O AQUA VITAL 1.90.1](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.1/aqua-vital-1.90.1.jar)
 
-## ⚠️ IMPORTANTE: novidades da 1.88.0
+## ⚠️ IMPORTANTE: novidades da 1.90.1
 
 Se você baixou uma versão antiga, apague o `.jar` velho da pasta `mods` e ponha este. Com os dois juntos, o jogo não abre.
 
 **O que tem de novo:**
 
+- 🌪️ **Desastres naturais:** digite `/desastres` e escolha no menu: tornado, tromba d'água, furacão, vendaval, granizo, enchente, tempestade de areia, ressaca e deslizamento. Cada um tem força de 1 a 3, e o botão **PARAR TUDO** acaba com ele. As casas ficam inteiras, a não ser que você ligue o contrário no menu. Árvores podem cair.
+- 🎢 **Parque aquático:** o comando `/parqueaquatico` constrói um parque com toboáguas, boias, piscina de ondas, rio lento e um baldão que vira. Pra desfazer: `/aquavital_desfaz`.
+- 🌋 **Lava no labirinto:** a lava agora desce de um corredor pro outro, igual à água. Dá pra fazer corrida de água contra lava!
+- 🦀 **36 coisas da vida real:** siri, sapo, lagartixa, teia com orvalho, gelo pendurado, bando de pássaros e mais. Aparecem sozinhas.
+- 💧 **Água passa onde devia:** folha, grade, andaime e outros blocos com buraco não seguram mais a água.
+
+Os comandos precisam estar ligados no mundo. Teste os desastres num **mundo novo**.
+
+Isso tudo foi testado fora do jogo, mas ainda não dentro dele. A ressaca e a tromba d'água tiveram menos teste, e a tempestade de areia é a mais pesada. É beta! Achou um erro? Conta pra gente!
+
+![Tornado, tromba d'água, tempestade de areia e granizo, no nosso laboratório fora do jogo](fotos/desastres.jpg)
+
+![O parque aquático, no nosso laboratório fora do jogo](fotos/parque.jpg)
+
+![A lava descendo os corredores, no nosso laboratório fora do jogo](fotos/lava-corredor.jpg)
+
+**O que já veio na 1.88:**
+
 - 🧊 **Cubo infinito realista:** o bloco que jorra sem parar virou um cubo de líquido de verdade: quina redonda, treme, e a luz quebra lá dentro. Tem de água, piscina, lava, slime, mel, leite, açaí, refri, ácido, cimento e dos líquidos que você cria no F7.
 - 💪 **Impossível de quebrar:** nem soco no criativo, nem TNT, nem pistão. Pra parar, clique nele com um bloco na mão: o bloco entra no lugar.
 - 💧 **Água mais bonita:** o jato ficou azul e transparente, com gotinhas finas e respingo.
 - 🔥 **Água apaga fogo:** fogo, fogo azul e casa pegando fogo apagam com vapor, e a brasa vira carvão.
-
-O cubo e o fogo passaram nos testes fora do jogo, e a água foi conferida em fotos. Dentro do jogo ainda não foram testados. É beta! Achou um erro? Conta pra gente!
 
 ![Os cubos infinitos, no nosso laboratório fora do jogo](fotos/cubos.jpg)
 
@@ -72,7 +88,7 @@ Mod de Minecraft (Fabric 1.21.1) que troca a água, a lava, a areia e a neve de 
 1. Tenha o Minecraft **Java 1.21.1**.
 2. Instale o [Fabric Loader](https://fabricmc.net/use/) (0.16 ou mais novo) para a 1.21.1.
 3. Baixe o [Fabric API](https://modrinth.com/mod/fabric-api) da 1.21.1.
-4. Baixe o [aqua-vital-1.88.0.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.88.0/aqua-vital-1.88.0.jar).
+4. Baixe o [aqua-vital-1.90.1.jar](https://github.com/SuelaineDias90/aqua-vital/releases/download/v1.90.1/aqua-vital-1.90.1.jar).
 5. Ponha os dois arquivos `.jar` na pasta `mods` do Minecraft e abra o jogo pelo Fabric.
 
 A tecla **F7** abre os ajustes. Se ficar lento, abaixe por lá.
